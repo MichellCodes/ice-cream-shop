@@ -219,6 +219,15 @@
   
     .about { padding: 40px 20px; gap: 30px; }
     .about-image { width: 100%; max-width: 380px; height: 400px; margin: 0 auto; }
+    .about { align-items: stretch; }
+    .about-image {
+      flex: none;          /* the actual fix */
+      width: 100%;
+      max-width: 380px;
+      height: 400px;
+      margin: 0 auto;
+    }
+.about-text { flex: none; }
     .yellow-circle { width: 150px; height: 150px; }
     .light-pink-circle { width: 320px; height: 320px; left: 30px; top: 30px; }
     .about-image img { width: 240px; height: 240px; top: 70px; left: 70px; }
@@ -239,6 +248,11 @@
     .hero-image { height: 360px; }
     .pink-circle { width: 320px; height: 320px; }
     .hero-image img { width: 240px; height: 240px; top: 50px; }
+  
+    .about-image { height: 340px; max-width: 320px; }
+    .yellow-circle { width: 120px; height: 120px; }
+    .light-pink-circle { width: 280px; height: 280px; left: 20px; top: 20px; }
+    .about-image img { width: 210px; height: 210px; top: 55px; left: 55px; }
   
     .about-text h2 { font-size: 30px; gap: 12px; }
     .about-text h2 .line { width: 50px; }
