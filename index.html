@@ -24,6 +24,9 @@
       <li><a href="https://wa.me/254143038265?text=Hello%2C%20I%20would%20like%20to%20order%20ice%20cream" target="_blank" rel="noopener">Contact Us</a></li>
     </ul>
   </nav>
+  <button class="menu-toggle" aria-label="Open menu">
+    <i class="fa-solid fa-bars"></i>
+  </button>
   <div class="nav-right">
     <a href="#">Login <i class="fa-solid fa-user"></i></a>
     <a href="#" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></a>
@@ -62,6 +65,13 @@
     <a href="#" class="btn btn-bold">Read More</a>
   </div>
 </section>
-
+<script>
+    const toggle = document.querySelector('.menu-toggle');
+    const links = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => links.classList.toggle('open'));
+    links.querySelectorAll('a').forEach(a =>
+      a.addEventListener('click', () => links.classList.remove('open'))
+    );
+  </script>
 </body>
 </html>
